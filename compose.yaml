@@ -7,7 +7,7 @@ x-database-url: &database-url postgresql://moneyworks:${POSTGRES_PASSWORD}@db:54
 
 services:
   db:
-    image: postgres:18.6
+    image: postgres:18.7
     restart: unless-stopped
     environment:
       POSTGRES_DB: moneyworks
